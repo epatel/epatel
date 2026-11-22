@@ -16,15 +16,18 @@ Two things keep showing up in my repos:
 
 **Old machines.** A Macintosh Plus running on an ESP32. A 6502 rebuilt out of 4,051 discrete
 transistors. A small-C compiler for the C64, in JavaScript. The Jupiter ACE, the 1982 micro
-that booted into FORTH instead of BASIC, brought back to iPad and Android. A Palm OS portal,
-because someone had to.
+that booted into FORTH instead of BASIC, brought back to iPad and Android. Google's retired AIY
+voice and vision kits, running again on a current Raspberry Pi OS. A Palm OS portal, because
+someone had to.
 
 **New agents.** Scrum boards that dispatch Claude agents into isolated git worktrees. Systems
 that turn GitHub issues into pull requests while I'm asleep. Workflows you wire up in the
-browser and chain into each other. And now a book, written with agents, about working with them.
+browser and chain into each other. A code health score that tells the agent when its change
+made things worse. And now a book, written with agents, about working with them.
 
 The overlap is the fun part: both are about giving a small, constrained machine a very clear
-job and seeing how far it gets.
+job and seeing how far it gets. Lately that is literal: a pocket-sized box that runs the models
+itself, reached over Wi-Fi.
 
 ---
 
@@ -39,20 +42,24 @@ job and seeing how far it gets.
 | **[claude-agents-dashboard](https://github.com/epatel/claude-agents-dashboard)** | A scrum board that orchestrates Claude agents, one git worktree per task. `Python` |
 | **[workflow-builder](https://github.com/epatel/workflow-builder)** | Define agent workflows in the browser, run them with the Claude Agent SDK, watch them live. `Python` |
 | **[vps-ai](https://github.com/epatel/vps-ai)** | Autonomous agents that turn GitHub issues into code. |
+| **[ai-health](https://github.com/epatel/ai-health)** | Code health scores (1–10) as feedback for coding agents: did this change make things better or worse? CLI, MCP server, Claude Code hooks. `Python` |
+| **[tiiny-cli](https://github.com/epatel/tiiny-cli)** | `tai`: every model on a Tiiny pocket AI device, from the terminal. `Python` |
 | **[cc64-web](https://github.com/epatel/cc64-web)** | The cc64 small-C compiler for the Commodore 64, reimplemented in JS. |
-| **[terminal_pad](https://github.com/epatel/terminal_pad)** | An infinite 2D canvas text pad that lives in your terminal. `Rust` |
 
-<sub>~150 repos in total. The rest are experiments, forks, and things I needed once, like a
-<a href="https://github.com/epatel/zine-creator">fold-and-cut zine maker</a> and
-<a href="https://github.com/epatel/sanzo-wada-mobile-demo">Sanzo Wada's color pairs on a phone UI</a>.</sub>
+<sub>~170 repos in total. The rest are experiments, forks, and things I needed once, like a
+<a href="https://github.com/epatel/diy-ir-cam">pocket thermal camera on an ESP32</a>, the
+<a href="https://github.com/epatel/aiy-vision-kit">AIY Vision</a> and
+<a href="https://github.com/epatel/aiy-voice-kit">Voice</a> kit ports,
+<a href="https://github.com/epatel/terminal_pad">an infinite text pad for the terminal</a> and a
+<a href="https://github.com/epatel/zine-creator">fold-and-cut zine maker</a>.</sub>
 
 ---
 
 ### Lately on the blog
 
+- [Known stack](https://memention.com/blog/2026/10/16/Known-stack.html): name what the model already knows, write cards only for what it can't
 - [Arguing in public](https://memention.com/blog/2026/09/23/Arguing-in-public.html): why I wrote *The Agentic Playbook*, and why it cites everything
 - [I love melted cheese](https://memention.com/blog/2026/07/08/I-love-melted-cheese.html): pizza menus you can filter, built on chained agent workflows
-- [A lab in the closet](https://memention.com/blog/2026/06/12/A-lab-in-the-closet.html): a Raspberry Pi 5 that keeps the agents working after the laptop lid closes
 
 ---
 
