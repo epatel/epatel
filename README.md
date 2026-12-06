@@ -23,7 +23,9 @@ someone had to.
 **New agents.** Scrum boards that dispatch Claude agents into isolated git worktrees. Systems
 that turn GitHub issues into pull requests while I'm asleep. Workflows you wire up in the
 browser and chain into each other. A code health score that tells the agent when its change
-made things worse. And now a book, written with agents, about working with them.
+made things worse. A tool that keeps a project's agent skills current and tells the agent how
+to set itself up. A simulation workbench where the agent reads your source and builds the
+model. And a book, written with agents, about working with them.
 
 The overlap is the fun part: both are about giving a small, constrained machine a very clear
 job and seeing how far it gets. Lately that is literal: a pocket-sized box that runs the models
@@ -40,14 +42,17 @@ itself, reached over Wi-Fi.
 | **[discrete6502](https://github.com/epatel/discrete6502)** | A MOS 6502 CPU rebuilt from 4,051 discrete transistors. |
 | **[iACE2](https://github.com/epatel/iACE2)** | A Jupiter ACE emulator for tablets and phones, with the original FORTH manual built in. `Dart` `C` |
 | **[claude-agents-dashboard](https://github.com/epatel/claude-agents-dashboard)** | A scrum board that orchestrates Claude agents, one git worktree per task. `Python` |
-| **[workflow-builder](https://github.com/epatel/workflow-builder)** | Define agent workflows in the browser, run them with the Claude Agent SDK, watch them live. `Python` |
 | **[vps-ai](https://github.com/epatel/vps-ai)** | Autonomous agents that turn GitHub issues into code. |
 | **[ai-health](https://github.com/epatel/ai-health)** | Code health scores (1–10) as feedback for coding agents: did this change make things better or worse? CLI, MCP server, Claude Code hooks. `Python` |
-| **[tiiny-cli](https://github.com/epatel/tiiny-cli)** | `tai`: every model on a Tiiny pocket AI device, from the terminal. `Python` |
+| **[ai-setup-tool](https://github.com/epatel/ai-setup-tool)** | `ast`: a package manager for a project's agent skills, cards and commands, with org-wide sets and prompts that let the agent pick its own setup. [Guide](https://epatel.github.io/ai-setup-tool/). `Python` |
+| **[sim-bench](https://github.com/epatel/sim-bench)** | Discrete-event simulation on a browser canvas, with what-if scenarios and a Claude agent that builds models from source code. `Python` |
 | **[cc64-web](https://github.com/epatel/cc64-web)** | The cc64 small-C compiler for the Commodore 64, reimplemented in JS. |
 
-<sub>~170 repos in total. The rest are experiments, forks, and things I needed once, like a
-<a href="https://github.com/epatel/diy-ir-cam">pocket thermal camera on an ESP32</a>, the
+<sub>~170 repos in total. The rest are experiments, forks, and things I needed once, like
+<a href="https://github.com/epatel/workflow-builder">agent workflows wired up in the browser</a>,
+<a href="https://github.com/epatel/tiiny-cli">a terminal client for a pocket AI box</a>, a
+<a href="https://github.com/epatel/diy-ir-cam">pocket thermal camera on an ESP32</a>, a
+<a href="https://github.com/epatel/steely">status panel for a Raspberry Pi</a>, the
 <a href="https://github.com/epatel/aiy-vision-kit">AIY Vision</a> and
 <a href="https://github.com/epatel/aiy-voice-kit">Voice</a> kit ports,
 <a href="https://github.com/epatel/terminal_pad">an infinite text pad for the terminal</a> and a
@@ -57,9 +62,9 @@ itself, reached over Wi-Fi.
 
 ### Lately on the blog
 
+- [Self configuring](https://memention.com/blog/2026/12/06/Self-configuring.html): a package manager for agent skills, and a tool that tells the agent how to set it up
+- [Keeping score](https://memention.com/blog/2026/11/27/Keeping-score.html): scoring the health of six of my repos, commit by commit, and letting agents clean up
 - [Known stack](https://memention.com/blog/2026/10/16/Known-stack.html): name what the model already knows, write cards only for what it can't
-- [Arguing in public](https://memention.com/blog/2026/09/23/Arguing-in-public.html): why I wrote *The Agentic Playbook*, and why it cites everything
-- [I love melted cheese](https://memention.com/blog/2026/07/08/I-love-melted-cheese.html): pizza menus you can filter, built on chained agent workflows
 
 ---
 
